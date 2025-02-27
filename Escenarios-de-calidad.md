@@ -50,7 +50,7 @@
 | **Artefacto**| Sistema                                            |
 | **Ambiente** | En operación normal                                |
 | **Respuesta**| La sesión debe expirar automáticamente             |
-| **Medida**   | Pasados 30 minutos de inactividad                  |
+| **Medida**   | Pasados 1 mes                  |
 
 ---
 
@@ -180,14 +180,4 @@
 
 ---
 
-## Escenario de Calidad: EC014 - Modificación
 
-| **Campo**    | **Descripción**                                    |
-| ------------ | -------------------------------------------------- |
-| **ID**       | EC014                                              |
-| **Fuente**   | Usuario                                            |
-| **Estimulo** | Petición al backend                                |
-| **Artefacto**| Sistema                                            |
-| **Ambiente** | En operación normal                                |
-| **Respuesta**| Soportar cambios al código                         |
-| **Medida**   | En menos de 3 horas se pueden hacer y probar cambios, sin efectos negativos |
