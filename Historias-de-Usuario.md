@@ -1,10 +1,10 @@
 
 ## H001 - Registro de usuarios mediante correo electrónico
 
-### Descripción
+ Descripción
 **Yo como** usuario, **quiero** registrarme en la plataforma utilizando mi cuenta de correo electrónico **para** acceder a todas sus funcionalidades.
 
-### Criterios de aceptación
+ Criterios de aceptación
 - El usuario debe visualizar un formulario de registro con los campos: **Nombre, Correo Electrónico y Contraseña**.
 - Todos los campos son **obligatorios** para completar el registro.
 - El correo electrónico debe tener un **formato válido**.
@@ -14,9 +14,9 @@
 - Si el formato del correo es inválido, se **notificará al usuario**.
 - Si la contraseña no cumple con los requisitos, se mostrará un **mensaje indicando los criterios necesarios**.
 
-### Wireframe
+ Wireframe
 ![Wireframe - Registro de Usuario](ruta/al/wireframe.png)
 
-### Mockup
+ Mockup
 ![Mockup - Registro de Usuario](ruta/al/mockup.png)
 
