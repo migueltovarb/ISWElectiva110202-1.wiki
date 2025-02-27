@@ -22,7 +22,7 @@
 # 7. Disponibilidad (CONFIABILIDAD):
  La plataforma debe estar disponible al menos el 100% del tiempo, con un tiempo de inactividad al año para mantenimiento.
 
-## 8. Rendimiento de Base de Datos (RENDIMIENTO):
+# 8. Rendimiento de Base de Datos (RENDIMIENTO):
  La base de datos debe responder con rapidez a cualquier consulta hecha.
 
 # 9. Escalabilidad de la base de datos (USABILIDAD):
