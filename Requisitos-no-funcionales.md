@@ -10,7 +10,7 @@
  Implementar autenticación por correo para usuarios que lo soliciten y para accesos administrativos de alto privilegio.
 
 # 4. Gestión de Sesiones (SEGURIDAD):
- Las sesiones de usuario deben expirar automáticamente después de 30 minutos de inactividad.
+ Las sesiones de usuario deben expirar automáticamente después de 1 mes.
 
 # 5. Tiempo de Respuesta (RENDIMIENTO):
  El sistema debe ser capaz de responder a las solicitudes de los usuarios en menos de 2 segundos.
