@@ -1,6 +1,6 @@
 
 
-# 1. Asegurar identidad (SEGURIDAD):
+# 1. [Asegurar identidad (SEGURIDAD):](https://github.com/migueltovarb/ISWElectiva110202-1/wiki/Escenarios-de-calidad#escenario-de-calidad-ec001---seguridad)
  sistema debe garantizar la identidad de los usuarios que ingresan a realizar operaciones en el sistema.
 
 # 2. Confidencialidad de los datos (SEGURIDAD):
