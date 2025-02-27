@@ -1,4 +1,3 @@
-# Historias de Usuario
 
 ## H001 - Registro de usuarios mediante correo electrónico
 
