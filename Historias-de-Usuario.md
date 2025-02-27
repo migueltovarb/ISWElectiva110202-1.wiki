@@ -32,10 +32,10 @@
 - No se permiten registros con correos **ya utilizados** en la plataforma.
 - Si el usuario ya tiene una cuenta registrada manualmente, se le debe ofrecer la opción de **vincularla con su red social**.
 
-  **Wireframe**
+  _**Wireframe**_
 ![Wireframe - Registro con Red Social](ruta/al/wireframe_redsocial.png)
 
-  **Mockup**
+  _**Mockup**_
 ![Mockup - Registro con Red Social](ruta/al/mockup_redsocial.png)
 
 
