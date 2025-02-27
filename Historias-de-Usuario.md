@@ -17,7 +17,7 @@
   **Wireframe**
 ![Wireframe - Registro de Usuario](ruta/al/wireframe.png)
 
- **Mockup**
+  **Mockup**
 ![Mockup - Registro de Usuario](ruta/al/mockup.png)
 
 ## H002 - Registro de usuarios mediante red social
@@ -32,10 +32,10 @@
 - No se permiten registros con correos **ya utilizados** en la plataforma.
 - Si el usuario ya tiene una cuenta registrada manualmente, se le debe ofrecer la opción de **vincularla con su red social**.
 
- **Wireframe**
+  **Wireframe**
 ![Wireframe - Registro con Red Social](ruta/al/wireframe_redsocial.png)
 
- **Mockup**
+  **Mockup**
 ![Mockup - Registro con Red Social](ruta/al/mockup_redsocial.png)
 
 
