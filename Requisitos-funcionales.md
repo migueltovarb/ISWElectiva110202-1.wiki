@@ -1,5 +1,5 @@
 # 1.Registro de usuario.
-## R001 [Registro de usuarios – Correo]
+## R001 [Registro de usuarios – Correo](https://github.com/migueltovarb/ISWElectiva110202-1/issues/1)
 ## R002 [Registro de usuarios – Red social]
 ## R003 [Registro de usuarios – Teléfono]
 ## R004 [Inicio de sesión a través de correo]
