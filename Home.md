@@ -1,6 +1,3 @@
-# <span style="font-size: 60px; font-weight: bold; color: orange; text-shadow: -3px -3px 0 black, 3px -3px 0 black, -3px 3px 0 black, 3px 3px 0 black;">
-  WE EAT
-</span>
 
 ## Bienvenido a WeEat 🍽️🚀  
 
