@@ -96,21 +96,7 @@
 
 ---
 
-## Escenario de Calidad: EC008 - Rendimiento
-
-| **Campo**    | **Descripción**                                    |
-| ------------ | -------------------------------------------------- |
-| **ID**       | EC008                                              |
-| **Fuente**   | Base de datos                                      |
-| **Estimulo** | Petición a la base de datos                        |
-| **Artefacto**| Base de datos                                      |
-| **Ambiente** | En operación normal                                |
-| **Respuesta**| Responder a cualquier consulta                     |
-| **Medida**   | 2000ms o menos                                     |
-
----
-
-## Escenario de Calidad: EC009 - Usabilidad
+## Escenario de Calidad: EC008 - Mantenibilidad
 
 | **Campo**    | **Descripción**                                    |
 | ------------ | -------------------------------------------------- |
@@ -120,11 +106,11 @@
 | **Artefacto**| Base de datos                                      |
 | **Ambiente** | Operación normal                                   |
 | **Respuesta**| Manejar muchas peticiones                          |
-| **Medida**   | 100 peticiones a la vez                            |
+| **Medida**   | 100% de rendimiento                          |
 
 ---
 
-## Escenario de Calidad: EC010 - Usabilidad
+## Escenario de Calidad: EC09 - Observabilidad
 
 | **Campo**    | **Descripción**                                    |
 | ------------ | -------------------------------------------------- |
@@ -134,11 +120,11 @@
 | **Artefacto**| Sistema                                            |
 | **Ambiente** | En operación normal                                |
 | **Respuesta**| Mostrar un mensaje de error                        |
-| **Medida**   | Número de errores en el sistema                    |
+| **Medida**   | 100%                   |
 
 ---
 
-## Escenario de Calidad: EC011 - Rendimiento
+## Escenario de Calidad: EC010 - Rendimiento
 
 | **Campo**    | **Descripción**                                    |
 | ------------ | -------------------------------------------------- |
@@ -152,7 +138,7 @@
 
 ---
 
-## Escenario de Calidad: EC012 - Portabilidad
+## Escenario de Calidad: EC011 - Compatibilidad
 
 | **Campo**    | **Descripción**                                    |
 | ------------ | -------------------------------------------------- |
@@ -163,20 +149,6 @@
 | **Ambiente** | Migración de tecnologías                           |
 | **Respuesta**| Fácil despliegue o migración                       |
 | **Medida**   | Cero fallos críticos durante o después del despliegue |
-
----
-
-## Escenario de Calidad: EC013 - Rendimiento
-
-| **Campo**    | **Descripción**                                    |
-| ------------ | -------------------------------------------------- |
-| **ID**       | EC013                                              |
-| **Fuente**   | Usuario                                            |
-| **Estimulo** | Petición al backend                                |
-| **Artefacto**| Sistema                                            |
-| **Ambiente** | En operación normal                                |
-| **Respuesta**| Garantizar rápida respuesta                        |
-| **Medida**   | Promedio de latencia < 1 segundo                   |
 
 ---
 
