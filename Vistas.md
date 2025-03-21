@@ -4,8 +4,7 @@
 # Vista funcional
 ![Funcional1](https://github.com/user-attachments/assets/3a5feb99-de96-4743-8a05-c71aefaf5dce)
 
-# 
-Vista de contexto
+# Vista de contexto
 ![contexto](https://github.com/user-attachments/assets/36a0c05c-7030-414d-8551-4b4cb0076ac8)
 
 # Vista de Informacion
