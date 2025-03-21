@@ -1,3 +1,9 @@
+# Vista de despliegue
+![despliegue](https://github.com/user-attachments/assets/38137b98-a6ab-4d8b-a9d2-d332929bd88b)
+
+# Vista funcional
+![funcional](https://github.com/user-attachments/assets/4f33662b-3319-416b-b275-e7d8a1020852)
+
 # Vista de Informacion
 ![Vista_Desarrollo](https://github.com/user-attachments/assets/a6505f94-2a4d-4d51-8977-aada5ef49ca4)
 # Vistas de Desarrollo
