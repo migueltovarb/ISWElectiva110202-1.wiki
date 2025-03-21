@@ -18,7 +18,6 @@ Tomas Benavides Calderon.
 ✅ **Pedidos en línea** – Realiza pedidos fácilmente desde la web.  
 ✅ **Menú interactivo** – Explora platos con imágenes y descripciones detalladas.  
 ✅ **Seguimiento de tu pedido** – Sigue el estado de tu pedido desde la cocina hasta la entrega.  
-✅ **Pago seguro** – Diferentes métodos de pago para tu comodidad.  
 
 ---
 
