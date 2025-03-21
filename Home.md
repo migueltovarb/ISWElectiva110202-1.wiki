@@ -3,10 +3,13 @@
 
 WeEat es una plataforma web moderna tanto para browser como para móvil para realizar domicilios y pedidos en línea de tu restaurante favorito. Con una interfaz fácil de usar y un sistema eficiente, hacer pedidos nunca fue tan sencillo.
 
+---
+
 # Proyecto creado por 
 
-River Alejandro Bonilla Florez
-Tomas Benavides Calderon
+River Alejandro Bonilla Florez.
+
+Tomas Benavides Calderon.
 
 ---
 
