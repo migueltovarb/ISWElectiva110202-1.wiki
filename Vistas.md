@@ -1,5 +1,5 @@
 # Vista de despliegue
-![despliegue](https://github.com/user-attachments/assets/38137b98-a6ab-4d8b-a9d2-d332929bd88b)
+![Despliegue1](https://github.com/user-attachments/assets/1889d77a-94b3-4b3d-ac94-58cedbf48b15)
 
 # Vista funcional
 ![funcional](https://github.com/user-attachments/assets/4f33662b-3319-416b-b275-e7d8a1020852)
