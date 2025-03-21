@@ -2,7 +2,7 @@
 ![Despliegue1](https://github.com/user-attachments/assets/1889d77a-94b3-4b3d-ac94-58cedbf48b15)
 
 # Vista funcional
-![funcional](https://github.com/user-attachments/assets/4f33662b-3319-416b-b275-e7d8a1020852)
+![Funcional1](https://github.com/user-attachments/assets/3a5feb99-de96-4743-8a05-c71aefaf5dce)
 
 # Vista de Informacion
 ![Vista_Desarrollo](https://github.com/user-attachments/assets/a6505f94-2a4d-4d51-8977-aada5ef49ca4)
