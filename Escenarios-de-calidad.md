@@ -77,8 +77,8 @@
 | **Estimulo** | Codificar el proyecto                              |
 | **Artefacto**| Código                                             |
 | **Ambiente** | Tiempo de diseño                                   |
-| **Respuesta**| Hacer el código limpio                             |
-| **Medida**   | 100% clean code                                    |
+| **Respuesta**| Hacer el código limpio y pruebas unitarias                             |
+| **Medida**   | coverage > 80%                                    |
 
 ---
 
