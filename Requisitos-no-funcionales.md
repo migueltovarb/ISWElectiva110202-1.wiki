@@ -16,7 +16,7 @@
  El sistema debe ser capaz de responder a las solicitudes de los usuarios en menos de 2 segundos.
 
 # 6. [Pruebas Automatizadas (FIABILIDAD):](https://github.com/migueltovarb/ISWElectiva110202-1/wiki/Escenarios-de-calidad#escenario-de-calidad-ec006---modificabilidad)
- El código del sistema debe seguir principios de diseño limpio (Clean Code). Esto incluye pruebas unitarias y de integración automatizadas.
+ Se deben implementar pruebas unitarias y de integración automatizadas para verificar la funcionalidad y el comportamiento del sistema de manera efectiva.
 
 
 # 7. [Disponibilidad (CONFIABILIDAD):](https://github.com/migueltovarb/ISWElectiva110202-1/wiki/Escenarios-de-calidad#escenario-de-calidad-ec007---confiabilidad)
