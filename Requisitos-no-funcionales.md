@@ -15,7 +15,7 @@
 # 5. [Tiempo de Respuesta (RENDIMIENTO):](https://github.com/migueltovarb/ISWElectiva110202-1/wiki/Escenarios-de-calidad#escenario-de-calidad-ec005---rendimiento)
  El sistema debe ser capaz de responder a las solicitudes de los usuarios en menos de 2 segundos.
 
-# 6. [Mantenibilidad del Código (MODIFICABILIDAD):](https://github.com/migueltovarb/ISWElectiva110202-1/wiki/Escenarios-de-calidad#escenario-de-calidad-ec006---modificabilidad)
+# 6. [Pruebas Automatizadas (FIABILIDAD):](https://github.com/migueltovarb/ISWElectiva110202-1/wiki/Escenarios-de-calidad#escenario-de-calidad-ec006---modificabilidad)
  El código del sistema debe seguir principios de diseño limpio (Clean Code). Esto incluye pruebas unitarias y de integración automatizadas.
 
 
