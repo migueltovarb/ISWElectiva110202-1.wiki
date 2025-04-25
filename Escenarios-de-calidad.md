@@ -68,7 +68,7 @@
 
 ---
 
-## Escenario de Calidad: EC006 - Modificabilidad
+## Escenario de Calidad: EC006 - Fiabilidad
 
 | **Campo**    | **Descripción**                                    |
 | ------------ | -------------------------------------------------- |
@@ -77,7 +77,7 @@
 | **Estimulo** | Codificar el proyecto                              |
 | **Artefacto**| Código                                             |
 | **Ambiente** | Tiempo de diseño                                   |
-| **Respuesta**| Hacer el código limpio y pruebas unitarias                             |
+| **Respuesta**| Hacer el código limpio y realizar pruebas unitarias e integración automatizadas                          |
 | **Medida**   | coverage > 80%                                    |
 
 ---
