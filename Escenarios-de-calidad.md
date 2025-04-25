@@ -144,7 +144,7 @@
 | ------------ | -------------------------------------------------- |
 | **ID**       | EC012                                              |
 | **Fuente**   | Programador                                        |
-| **Estimulo** | Cambio de base de datos                            |
+| **Estimulo** | Cambio de proveedor                           |
 | **Artefacto**| Sistema                                            |
 | **Ambiente** | Migración de tecnologías                           |
 | **Respuesta**| Fácil despliegue o migración                       |
