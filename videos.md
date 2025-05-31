@@ -16,8 +16,7 @@ https://github.com/user-attachments/assets/bf5c1ee8-0857-4e50-a3d7-8fd35e5bb6f9
 ## Retrospectiva
 
 
-https://github.com/user-attachments/assets/aad0a8c2-85e3-4993-b47b-7d1b50820cf1
-
+https://github.com/user-attachments/assets/e7d55481-1899-4ac6-9a0c-75e4fdbabfbc
 
 
 ---
